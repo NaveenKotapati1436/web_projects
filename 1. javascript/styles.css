@@ -1,0 +1,110 @@
+/* FILTER BUTTON STYLING */
+.filter-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 15px;
+  border: 2px solid #ccc;
+  background: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* FILTER ICON */
+.filter-icon {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  position: relative;
+  width: 20px;
+}
+
+/* Slider Lines */
+.filter-icon span {
+  width: 20px;
+  height: 1px;
+  background-color: blue; /* Blue Color */
+  position: relative;
+}
+
+/* Circular Knobs (Hollow) */
+.filter-icon span::before {
+  content: "";
+  position: absolute;
+  top: 50%; /* Align in the middle of the line */
+  transform: translateY(-30%); /* Centering vertically */
+  width: 2px;
+  height: 2px;
+  border: 1px solid blue; /* Blue border to make it hollow */
+  background: white; /* Hollow inside */
+  border-radius: 50%;
+}
+
+/* Positioning the Knobs */
+.filter-icon span:nth-child(1)::before {
+  left: 3px;
+}
+
+.filter-icon span:nth-child(2)::before {
+  left: 14px;
+}
+
+.filter-icon span:nth-child(3)::before {
+  left: 7px;
+}
+
+/* SORT BUTTON STYLING */
+.arrow-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  border: 2px solid #ccc;
+  background: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* ARROW CONTAINER */
+.arrow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* SOLID LINE (DIRECTLY ATTACHED TO ARROWHEAD) */
+.arrow .solid-line {
+  width: 4px;
+  height: 12px;
+  background-color: blue;
+  margin-top: -1px; /* Ensures it touches the arrowhead */
+}
+
+/* DASHED LINE (GAP BETWEEN SOLID AND DASHED) */
+.arrow .dashed-line {
+  width: 4px;
+  height: 12px;
+  background: repeating-linear-gradient(to bottom, blue 0px, blue 6px, transparent 6px, transparent 12px);
+  margin-top: 4px; /* Creates the gap */
+}
+
+/* ARROWHEAD */
+.arrow .arrowhead {
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+}
+
+/* UP ARROW */
+.arrow.up .arrowhead {
+  border-bottom: 15px solid blue;
+}
+
+/* DOWN ARROW */
+.arrow.down .arrowhead {
+  border-top: 15px solid blue;
+}
+
+/*# sourceMappingURL=styles.css.map */
